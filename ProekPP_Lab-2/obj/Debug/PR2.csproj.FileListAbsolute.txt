@@ -1,0 +1,16 @@
+C:\Users\MSI 2024\source\repos\PR2\bin\Debug\PR2.exe.config
+C:\Users\MSI 2024\source\repos\PR2\bin\Debug\PR2.exe
+C:\Users\MSI 2024\source\repos\PR2\bin\Debug\PR2.pdb
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.csproj.AssemblyReference.cache
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form1.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Properties.Resources.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.csproj.GenerateResource.cache
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.csproj.CoreCompileInputs.cache
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.exe
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.pdb
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.exe.config
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form2.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form3.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form4.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form5.resources
+C:\Users\MSI 2024\source\repos\PR2\obj\Debug\PR2.Form6.resources
